@@ -14,3 +14,5 @@
 
 ## Research Papers 
 [Extraction of Pluvial Flood Relevant Volunteered Geographic Information (VGI) by Deep Learning from User Generated Texts and Photos](https://www.mdpi.com/2220-9964/7/2/39/htm)
+
+[Article on Deep learning in Satellite imagery](https://www.kdnuggets.com/2018/12/deep-learning-satellite-imagery.html)
